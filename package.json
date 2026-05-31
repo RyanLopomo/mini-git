@@ -1,0 +1,21 @@
+{
+  "name": "mini-git",
+  "version": "1.0.0",
+  "description": "Um mini Git funcional feito em Node.js com commit, histórico, status e diff.",
+  "main": "src/index.js",
+  "bin": {
+    "minigit": "./bin/minigit.js"
+  },
+  "scripts": {
+    "start": "node bin/minigit.js",
+    "link-local": "npm link"
+  },
+  "keywords": [
+    "git",
+    "nodejs",
+    "cli",
+    "version-control"
+  ],
+  "author": "Ryan Lopomo",
+  "license": "MIT"
+}
